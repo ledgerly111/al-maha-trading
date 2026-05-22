@@ -205,7 +205,7 @@ const portfolioPages = [
   },
   {
     "page": 16,
-    "text": "ADDRESS/LOCATIONP\n\nPlot No :38M",
+    "text": "ADDRESS/LOCATION\n\nPlot No :38M",
     "images": [
       {
         "sourceName": "Im44.jpg",
@@ -226,16 +226,6 @@ const portfolioPages = [
         "sourceName": "Im47.jpg",
         "src": "/pdf-extracted/page-16/05-Im47.jpg",
         "alt": "PDF page 16 image 5"
-      },
-      {
-        "sourceName": "Im48.jpg",
-        "src": "/pdf-extracted/page-16/06-Im48.jpg",
-        "alt": "PDF page 16 image 6"
-      },
-      {
-        "sourceName": "Im49.jpg",
-        "src": "/pdf-extracted/page-16/07-Im49.jpg",
-        "alt": "PDF page 16 image 7"
       },
       {
         "sourceName": "Im50.jpg",

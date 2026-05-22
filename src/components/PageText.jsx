@@ -173,6 +173,9 @@ function parsePageText(text, pageNum) {
 
   for (let i = 0; i < rawBlocks.length; i++) {
     const block = rawBlocks[i].trim();
+    if (pageNum === 5 && block === 'A') {
+      continue;
+    }
     if (/^\d+\.$/.test(block) && i + 1 < rawBlocks.length) {
       blocks.push(`${block} ${rawBlocks[i + 1].trim()}`);
       i++;
